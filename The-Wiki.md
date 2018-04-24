@@ -1,4 +1,4 @@
-# The Wiki
+# Commands
 here you will find experimental/useless commands documentation
 
 ### `set_steamid(steamid)`
