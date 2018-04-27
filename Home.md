@@ -5,6 +5,7 @@ here you will find experimental/useless commands documentation
 - [copy_session()](#copy_session)
 - [use_session()](#use_session)
 - [partner_id_to_steam_id()](#partner_id_to_steam_idsteamid32)
+- [toggle_messages()](#toggle_messages)
 ### `set_steamid(steamid)`
 this command will set a steamID for **non-logged-in** Handlers (if used on a logged-in handler, an exception will raise).
 - `steamid` can be a steamID, profileID, or trade link
