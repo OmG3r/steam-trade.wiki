@@ -1,6 +1,10 @@
 # Commands
 here you will find experimental/useless commands documentation
-
+## Table of content
+- [set_steamid()](#set_steamidsteamid)
+- [copy_session()](#copy_session)
+- [use_session()](#use_session)
+- [partner_id_to_steam_id()](#partner_id_to_steam_idsteamid32)
 ### `set_steamid(steamid)`
 this command will set a steamID for **non-logged-in** Handlers (if used on a logged-in handler, an exception will raise).
 - `steamid` can be a steamID, profileID, or trade link
@@ -53,4 +57,19 @@ require 'steam-trade'
 handler = Handler.new()
 puts handler.partner_id_to_steam_id(83905207) ## will output 76561198044170935
 
+```
+### toggle_messages()
+this command is a switch to enable/disable messages from the script.
+
+you will always receive the login messages.
+```ruby
+require 'steam-trade'
+acc = Handler.new('username', 'password', 'shared_secret')
+acc.toggle_messages()
+#2018-04-27 21:41:14 +0100 :: Handler started for xxxx
+#2018-04-27 21:41:21 +0100 :: logging-in
+#2018-04-27 21:41:24 +0100 :: logged in as xxxxx
+#2018-04-27 21:41:24 +0100 :: your steamid is xxxxx
+#2018-04-27 21:41:24 +0100 :: loaded API_KEY : xxxxxx
+#no more messages after this
 ```
