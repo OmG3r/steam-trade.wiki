@@ -44,3 +44,13 @@ logged = Handler.new('username','password')
 html = logged.use_session.get("https://steamcommunity.com/").content ##will give HTML with and account logged in
 
 ```
+
+### `partner_id_to_steam_id(steamID32)`
+- `steamID32` is the ID to convert into a steamID64
+```ruby
+require 'steam-trade'
+
+handler = Handler.new()
+puts handler.partner_id_to_steam_id(83905207) ## will output 76561198044170935
+
+```
