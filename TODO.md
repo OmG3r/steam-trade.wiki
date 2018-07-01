@@ -6,3 +6,5 @@
 - repartition functions by more accurate files names
 - ~~add chat handling functions~~
 - ~~add friends handling functions~~
+
+- add 'steamRememberLogin' to cookies save
