@@ -6,5 +6,7 @@
 - repartition functions by more accurate files names
 - ~~add chat handling functions~~
 - ~~add friends handling functions~~
+- ~~add 'steamRememberLogin' to cookies save~~
 
-- add 'steamRememberLogin' to cookies save
+14/07/2018:
+- add ability to select only assets with a certain appid
