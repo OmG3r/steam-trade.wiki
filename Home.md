@@ -59,7 +59,7 @@ handler = Handler.new()
 puts handler.partner_id_to_steam_id(83905207) ## will output 76561198044170935
 
 ```
-### toggle_messages()
+### `toggle_messages()`
 this command is a switch to enable/disable messages from the script.
 
 you will always receive the login messages.
@@ -74,3 +74,22 @@ acc.toggle_messages()
 #2018-04-27 21:41:24 +0100 :: loaded API_KEY : xxxxxx
 #no more messages after this
 ```
+### `vote_2018()`
+this command will vote in the steam awards of 2018 randomly.
+```ruby
+require 'steam-trade'
+acc = Handler.new('username', 'password', 'shared_secret')
+acc.vote_2018()
+```
+
+### `cottage()`
+this command will open all of the doors that are available to be opened
+
+```ruby
+require 'steam-trade'
+acc = Handler.new('username', 'password', 'shared_secret')
+acc.cottage
+```
+
+
+
